@@ -1,2 +1,2 @@
-Welcome to the Better-Leveling wiki!
+# Welcome
 The wiki is currently under construction!
