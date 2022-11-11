@@ -1,0 +1,3 @@
+# Combat
+# Crafting
+# Mining
