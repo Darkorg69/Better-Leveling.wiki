@@ -1,4 +1,4 @@
-# Combat
+# Combat Specialization
 
 ## Strength  
    `Increase strength and deal more damage.`
@@ -13,7 +13,7 @@
 ## Sneak Speed  
    `Sneak faster, for faster ambushes!`
 
-# Crafting
+# Crafting Specialization
 
 ## Green Thumb  
    `Grow crops around you faster!`
@@ -28,10 +28,7 @@
 ## Cooking Speed  
    `Smelt items in bound furnaces much faster.`
 
-**You can bind furnaces to you by sneaking and right-clicking with empty hands.**  
-**Works with Blast Furnace and Smoker too!**
-
-# Mining
+# Mining Specialization
 
 ## Stonecutting  
    `Increase the speed at which you break stone.`
